@@ -1,0 +1,7 @@
+git checkout main
+Switched to branch 'main'
+M	forked-repo
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+git merge bug-fix-typo
+Already up to date.
